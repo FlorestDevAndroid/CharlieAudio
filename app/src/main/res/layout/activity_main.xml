@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:tools="http://schemas.android.com/tools"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:fitsSystemWindows="true"
+            android:background="#FFFFFFFF"
+            tools:context=".MainActivity">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+        <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Charlie-Assistant BLE"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#FF000000"
+                android:gravity="center"
+                android:paddingBottom="12dp"/>
+
+        <EditText
+                android:id="@+id/etSsid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="SSID (название Wi-Fi)"
+                android:inputType="text"
+                android:maxLines="1"
+                android:textColor="#FF000000"
+                android:textColorHint="#FF888888"
+                android:background="#FFEEEEEE"
+                android:padding="12dp"/>
+
+        <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="Пароль"
+                android:inputType="textPassword"
+                android:maxLines="1"
+                android:textColor="#FF000000"
+                android:textColorHint="#FF888888"
+                android:background="#FFEEEEEE"
+                android:padding="12dp"/>
+
+        <Button
+                android:id="@+id/btnScan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Сканировать и подключиться"/>
+
+        <Button
+                android:id="@+id/btnSend"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Отправить SSID + пароль"/>
+
+        <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Статус: не подключено"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:textColor="#FF000000"/>
+
+        <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Лог:"
+                android:textStyle="bold"
+                android:textColor="#FF000000"/>
+
+        <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="4dp"
+                android:background="#11000000"
+                android:padding="8dp">
+
+            <TextView
+                    android:id="@+id/tvLog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textIsSelectable="true"
+                    android:fontFamily="monospace"
+                    android:textColor="#FF000000"
+                    android:textSize="12sp"/>
+        </ScrollView>
+
+    </LinearLayout>
+</ScrollView>
